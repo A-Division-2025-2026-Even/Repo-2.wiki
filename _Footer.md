@@ -1,4 +1,4 @@
-Generated Concepts
+### ** Generated Concepts**
 | Sub functions | Concept 1 | Concept 2 | Concept 3 | Concept 4 |
 |---------------|-----------|-----------|-----------|-----------|
 | Control maze board movement | Servo motor tilt | Servo motor tilt | DC motor tilt | Manual tilt |
