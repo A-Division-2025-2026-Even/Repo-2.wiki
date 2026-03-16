@@ -1,21 +1,13 @@
 [[Home]]
 
-[[Student information]]
-
 [[0.ED Worksheet]]
 
-[[Problem definition]]
+[[1.Team information]]
 
-[[Concept design]]
+[[2.Problem definition]]
 
-[[Concept selection]]
+[[3.Concept design]]
 
-[[Product Architecture]]
+[[4.Concept selection]]
 
-[[Virtual Implementation]]
-
-[[Physical Implementation]]
-
-[[Sustainability Calculations]]
-
-[[Motor and Adapter selection]]
+[[5.Product Architecture]]
