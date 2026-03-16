@@ -22,3 +22,28 @@
 | 18 | How should the usage facility be? | The game should be simple and easy to operate | Yes |  |  |
 | 19 | Should the system support portable operation? | Yes, the design should allow easy portability | Yes |  |  |
 | 20 | What is the time limit to complete the project? | Project development limited to 3 months |  |  | Yes |
+
+
+
+
+
+# Problem Definition
+
+## 1. Function-Based Problem Definition
+Design a radio-controlled maze ball game that operates using electrical power, receives wireless control signals from the user, tilts the maze board to guide the ball, allows the ball to move through the maze due to tilt and gravity, detects when the ball reaches the finish point, provides a completion indication, and measures the time taken to complete the maze.
+
+---
+
+## 2. Objective-Based Problem Definition
+Design a portable and visually appealing radio-controlled maze ball game that provides wireless control for convenient operation, uses a lightweight and durable structure, ensures safe electrical operation, and offers a simple and easy-to-use gaming experience for the user.
+
+---
+
+## 3. Function + Objective + Constraint Problem Definition
+Design a portable, visually appealing, and easy-to-operate radio-controlled maze ball game that operates using electrical power, receives wireless control commands from the user, tilts the maze board to guide a ball through the maze, detects the completion of the maze, indicates the end of the game, and measures the time taken to complete it, while ensuring safe electrical operation and maintaining design constraints such as:
+
+- Wireless control distance limited to about **10 meters**
+- Operating time of about **1 hour**
+- Maze board size within about **1.5 cubic feet**
+- Tilt angle limited to about **35°**
+- Project completion within **3 months**
