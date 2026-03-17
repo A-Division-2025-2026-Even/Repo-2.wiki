@@ -47,5 +47,3 @@
 | 6 | Display completion time | LCD display | 7-segment display | LED timer | LCD display |
 | 7 | Indicate game completion | Flag indicator | LED light | Buzzer sound | LED indicator |
 
-
-<img width="1604" height="510" alt="Screenshot 2026-03-16 192531" src="https://github.com/user-attachments/assets/d1f1c9d6-9aac-4bca-ba15-7a4c929a953a" />
