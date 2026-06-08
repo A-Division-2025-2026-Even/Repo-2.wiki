@@ -65,3 +65,41 @@ Required Torque = 2.43 kg·cm
 - Required Torque = 2.43 kg·cm
 
 Since the rated torque of the MG995 servo motor is greater than the required torque, the motor is suitable for operating the maze tilting mechanism.
+
+
+# Adapter Selection
+
+## Servo Motor Used
+
+**MG995 Servo Motor**
+
+### Rated Voltage
+
+Rated Voltage = 4.8 V – 6 V
+
+### Rated Current
+
+Rated Current = 1 A
+
+### Current Requirement for Two Motors
+
+Since two servo motors are connected in parallel, the total current drawn is:
+
+Total Current = Current per Motor × Number of Motors
+
+Total Current = 1 A × 2
+
+Total Current = 2 A
+
+### Adapter Selection
+
+The power supply should provide:
+
+- Output Voltage = 5 V
+- Output Current = 2 A
+
+### Selected Adapter
+
+**5 V, 2 A Power Adapter**
+
+The selected adapter satisfies the voltage and current requirements of both MG995 servo motors and is suitable for powering the system.
