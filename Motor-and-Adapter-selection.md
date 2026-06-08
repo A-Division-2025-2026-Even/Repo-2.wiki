@@ -1,107 +1,67 @@
 # Motor Selection Calculation
 
 ## Material Used
-- Foam Board
+Foam Board
 
 ## Density of Material
 
-\[
-\rho = 1 \text{ g/cm}^3
-\]
+Density = 1 g/cm³
 
 ## Total Volume of the Maze
 
-\[
-V = 3 \text{ cm} \times 30 \text{ cm} \times 30 \text{ cm}
-\]
+Volume = 3 cm × 30 cm × 30 cm
 
-\[
-V = 2700 \text{ cm}^3
-\]
+Volume = 2700 cm³
 
 ## Mass Calculation
 
-\[
-m = \rho \times V
-\]
+Mass = Density × Volume
 
-\[
-m = 1 \times 2700
-\]
+Mass = 1 × 2700
 
-\[
-m = 2700 \text{ g}
-\]
+Mass = 2700 g
 
-\[
-m = 2.700 \text{ kg}
-\]
+Mass = 2.700 kg
 
 ## Force Calculation
 
-\[
-F = m \times g
-\]
+F = m × g
 
-\[
-F = 2.7 \times 9.81
-\]
+F = 2.7 × 9.81
 
-\[
-F = 26.487 \text{ N}
-\]
+F = 26.487 N
 
 ## Torque Calculation
 
-Radius of rotation:
+r = 0.06 m
 
-\[
-r = 0.06 \text{ m}
-\]
+Torque = (F × r) / 9.81
 
-\[
-\tau = \frac{F \times r}{9.81}
-\]
+Torque = (26.487 × 0.06) / 9.81
 
-\[
-\tau = \frac{26.487 \times 0.06}{9.81}
-\]
+Torque = 1.58922 / 9.81
 
-\[
-\tau = \frac{1.58922}{9.81}
-\]
+Torque = 0.162 kg·m
 
-\[
-\tau = 0.162 \text{ kg·m}
-\]
-
-\[
-\tau = 1.62 \text{ kg·cm}
-\]
+Torque = 1.62 kg·cm
 
 ## Total Torque
 
-\[
-\tau = 1.62 \text{ kg·cm}
-\]
+Total Torque = 1.62 kg·cm
 
 ## Applying Safety Factor
 
 Safety Factor = 1.5
 
-\[
-\tau_{required} = 1.62 \times 1.5
-\]
+Required Torque = 1.62 × 1.5
 
-\[
-\tau_{required} = 2.43 \text{ kg·cm}
-\]
+Required Torque = 2.43 kg·cm
 
 ## Suitable Motor
 
-### MG995 Servo Motor
+**MG995 Servo Motor**
 
-- Rated Torque = **9.4 kg·cm at 4.8 V**
-- Required Torque = **2.43 kg·cm**
+- Rated Torque = 9.4 kg·cm at 4.8 V
+- Required Torque = 2.43 kg·cm
 
 Since the rated torque of the MG995 servo motor is greater than the required torque, the motor is suitable for operating the maze tilting mechanism.
